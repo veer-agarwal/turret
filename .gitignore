@@ -1,0 +1,10 @@
+__pycache__/
+*.csv
+*.mp4
+*.pt
+recordings/
+datasets/
+models/
+runs/
+turret_limits.json
+turret/out/
